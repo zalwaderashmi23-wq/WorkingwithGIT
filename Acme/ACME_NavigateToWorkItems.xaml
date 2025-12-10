@@ -1,0 +1,96 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="NavigateToWorkItems" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="1142.4,826.4" sap2010:WorkflowViewState.IdRef="NavigateToWorkItems_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="48">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="Clicks the WorkItems button to navigate to the WorkItems page" DisplayName="Navigate to WorkItems" sap:VirtualizedContainerService.HintSize="696,580" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="{x:Null}" ConnectionId="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Use Browser Chrome: ACME System 1 - Dashboard" sap:VirtualizedContainerService.HintSize="484,526" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="{x:Null}" InteractionMode="DebuggerApi" IsIncognito="{x:Null}" OpenMode="{x:Null}" OutUiElement="{x:Null}" ScopeGuid="ad2fde8c-9fd7-4a4e-bea1-f3ff95cd0f31" UserDataFolderMode="{x:Null}" UserDataFolderPath="{x:Null}" Version="V2" WebDriverMode="{x:Null}">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,245" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NClick AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'Work Items'" sap:VirtualizedContainerService.HintSize="416,183" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="ad2fde8c-9fd7-4a4e-bea1-f3ff95cd0f31" Timeout="{x:Null}" Version="V3">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="https://acme-test.uipath.com/home" DesignTimeRectangle="184, 552, 200, 46" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Work Items'" FullSelectorArgument="&lt;webctrl aaname='                          Work Items' parentid='dashmenu' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='                          Work Items' parentid='dashmenu' tag='BUTTON' type='button' class='btn btn-default btn-lg' check:innerText='Work Items' /&gt;" Guid="64630a13-7ac5-4c6c-add0-4b1471daa4db" ImageBase64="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" InformativeScreenshot="b8e92114d0db3e3eeeb5166590e8d46b.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="FuzzySelector, Image" Version="V1" Visibility="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="0, 0, 0, 0" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAASJSURBVFhHvZdtbFNlFMePblYqvkYTRFyCLOrQhC9CjB80KCqaiCF80C+CRhIZClHJ3AsDt+6FjnbttIyXzRfI3NiYZIm46AcDm4XRN9a1XStu6waL2dgq2xhTTJZtj/9zy23vZltZafnwb/Pc3uf5/3ruec55LtEeZz90FRq/xWLPiwwgQipltYfHCRfWZg/lNXyMhQaac4LybYJ22ZOjfBbWZ4gyyXOEAcZJiwF+XHvM31jlubwx79fBzJw4Jc/NahnM3GkOisfZrYOZWuvw+ztODRRTCSJRJEV6NAjARJ/bxYamC2sAQFiEMCkuyXMBQDCXxGMAEAAIAKTa2wE/h8AfVwAUOcRL9f7tyQb42j2yPJUBCucC4MLrjb0fJQpgaHJm2crKzrbVDf4qHssAVc7LT0QFWJsgACHEQyllLkEfmgVtMYtdbUMnZACjbTg6wBvfhwHS9nur1Tq3EzvD+UpjrymSGWvFN7+bqeic416D25NS4tzMc1svXdtEm1sEVXgEfdKGjO8QMkC5LRAdYN3xMIBa77pGhdiWORax8khXIJI5a0mlV1CuRVAx7tW0H74OQOlfnRe07bSkpt5xzbwB7jN6LFSMrbLTJp6r7T4ZyZy17KBvStrbKDIPfOEpUADQ7paBDbnWwFMACOXAoVg5MAvA4LEpAFoimbMAMMP3MMBCvbtwDgABgIb/nr5NBqh2jSQPQFXWEQJYesAn1Hgsd+k6BPKpQgao8YwmGOCQb1oGUCsicI/RLegz5AZKsErn0skAdd7EA4QioATAvxa0G7Ufze1hU2ehDFCbaID0KACP8u5gANT9RV/GAXC/8YYBIj6CuADeVAAs2OuyS10LW2xVTfepSOasjGrfpASgxb2lTs1NASgrIZLIiwonKNsi1jT4f45kzko7EDZaaHDrbwrghaP+EMC7P/WfoE/PCso6K56t6xmMZM5K1SHb0copxypMzsBWGeCRfXEAPF8bBjjsG90ilVJuKngMXVcnH5trPiPECsqzcgmWttvFvyYXywCLTJ3zB3i5YRYAqcthnodF+OYCh8g/fek9vT2QUf/b2PLc1oFs4l5RgrnbzohnaruvAECaGysCNbEAXlO0YwZo/mNiK71zEhmO3zkfEGZVOULO4ywUGT5DsskHZjE2LV5VAqRxDvCjQR1YbPIW3FAEIgDQ28397bQDufAx2ipP4s7HB0xEhK+rNA6x8ZcBHQBICUBamGw/IyUxorRfBqj3zR+AmvsmVr3V1PfjgzqXuBu1PRX9fYnRM7Hphwvf9f8zpYJoLsCLR3uupO/rnHqyyidW1/mzZYAjnhjNKAYAAYAAQAAgABAACADE5lEACAAEAAJAqB0fdMYAwJEsdChNFsC3rpGMqAA4lK67BQB0Jx7jf4/lyOb1x/tKj50fW1phDzytt86WDjJAZZYhaWyIcM//qdL55+M66/D6VE5QJC+8JYDgqxkgUvDDAiTa7fjmMCVad0C0B+LaEXwdlF7NggN+V+PXJd5eTJcMyWvLnix89ECjUECS9vp3MjR7bXg6u/4FPqMYP5QOgtAAAAAASUVORK5CYII=" InformativeScreenshot="7888fb0724da3727336efaaf42327af9.jpg" Selector="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" Url="https://acme-test.uipath.com/home" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>
